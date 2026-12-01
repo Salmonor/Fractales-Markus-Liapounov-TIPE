@@ -1,0 +1,22 @@
+[project]
+name = "chaos-tipe"
+version = "1.0.0"
+description = "TIPE « Suite logistique et chaos déterministe » : bifurcations, exposant de Lyapunov et fractales de Markus-Lyapunov"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.21", "matplotlib>=3.5"]
+
+[project.optional-dependencies]
+notebook = ["jupyterlab", "ipywidgets>=8"]
+tests = ["pytest>=7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["chaos"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
